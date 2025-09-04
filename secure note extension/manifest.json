@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Secure Notes",
+  "version": "1.1",
+  "description": "Store and remind your passwords, emails, and notes securely.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
